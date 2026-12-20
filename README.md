@@ -1,5 +1,7 @@
 # web-build-secure
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 A Claude Code plugin for building and launching AI-built (vibe-coded) web apps without the usual holes. It runs a state machine from first plan to after launch. It won't call an app "ready" until a 28-item gate has evidence for every item, and no confirmed high or critical finding is open.
 
 ## Install
@@ -73,3 +75,7 @@ scripts/                   check scripts
 ```
 
 Version 1 was a single `SKILL.md`. Version 2 moved its content verbatim into the files above; `python scripts/coverage.py` checks that all 125 original lines are still present.
+
+## License
+
+[MITNC-1.0](LICENSE) (MIT + NO CLAUDE, from [the-shop/mitnc](https://github.com/the-shop/mitnc)): MIT-style terms for everyone except Anthropic, PBC and its affiliates. Section 2(c) of the license covers independent users who run the Work with their own chosen tools; read it before you rely on it.
