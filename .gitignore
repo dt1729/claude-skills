@@ -6,3 +6,8 @@
 
 # Dependencies
 node_modules/
+
+# Run handoffs and tool logs
+.tmp/
+.lld/
+__pycache__/

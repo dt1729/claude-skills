@@ -1,0 +1,11 @@
+{
+  "name": "dt1729-skills",
+  "owner": { "name": "dt1729" },
+  "plugins": [
+    {
+      "name": "web-build-secure",
+      "source": "./",
+      "description": "Build and security-review AI-built web apps: a plan-to-launch state machine, flaw catalogue, data-journey rulebase, 27-item evidence gate, check scripts and audit subagents."
+    }
+  ]
+}
