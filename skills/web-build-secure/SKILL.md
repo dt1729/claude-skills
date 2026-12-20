@@ -1,6 +1,6 @@
 ---
 name: web-build-secure
-description: Build and security-review AI-built (vibe-coded) websites and web apps, from first plan to launch and after. Use when vibe coding, building a site with Claude Code, Lovable, v0 or Cursor, reviewing an AI-built app that has users, logins, payments or a database, debugging or refactoring AI-generated code, or when the user says launch, ship, go live, deploy to production, or asks "is it ready?". Runs a state machine (plan, build, change, stage, audit, gate, ship, maintain) that dispatches to sub-skills, scripts and subagents; checks secrets in VITE_/NEXT_PUBLIC_ bundles, Supabase RLS, rate limits, IDOR, admin panels, AI-built auth, payment webhooks, source maps, HTTP security headers; and refuses to call an app ready until a 27-item gate has evidence.
+description: Build and security-review AI-built (vibe-coded) websites and web apps, from first plan to launch and after. Use when vibe coding, building a site with Claude Code, Lovable, v0 or Cursor, reviewing an AI-built app that has users, logins, payments or a database, debugging or refactoring AI-generated code, or when the user says launch, ship, go live, deploy to production, or asks "is it ready?". Runs a state machine (plan, build, change, stage, audit, gate, ship, maintain) that dispatches to sub-skills, scripts and subagents; checks secrets in VITE_/NEXT_PUBLIC_ bundles, Supabase RLS, rate limits, IDOR, admin panels, AI-built auth, payment webhooks, source maps, HTTP security headers; and refuses to call an app ready until a 28-item gate has evidence.
 argument-hint: "[status|plan|build|change|stage|audit|gate|ship] [staging-url]"
 ---
 
@@ -110,9 +110,9 @@ Sub-skills (loaded by name, or preloaded into subagents):
 
 | Skill | Holds | Load when |
 |---|---|---|
-| `wbs-flaws` | F1–F11: each flaw, its check, fix and script | BUILD (apply while writing); STAGE (agents preload it); any question about one flaw |
+| `wbs-flaws` | F1–F12: each flaw, its check, fix and script | BUILD (apply while writing); STAGE (agents preload it); any question about one flaw |
 | `wbs-rulebase` | The 99-rule data-journey template and how to fill it | PLAN; MAINTAIN with a new flow |
-| `wbs-gate` | The gate rule, the 27 items, waiver format | GATE; any "is it ready?" |
+| `wbs-gate` | The gate rule, the 28 items, waiver format | GATE; any "is it ready?" |
 | `wbs-verify` | The verification rules and negative tests | CHANGE; agents preload it |
 
 ## 5. Scripts
@@ -139,4 +139,4 @@ The original guide said "copy the template into the project as `RULEBASE.md`". T
 ## 7. Section map
 
 The reference files are the original single-file skill, moved verbatim. Their `§n` cross-references mean:
-§1 → `references/when-to-use.md` · §2 → `references/build-workflow.md` · §3 → `references/design-md.md` · §4 → `wbs-flaws` (F1–F11) · §5 → `wbs-gate` · §6 → `references/debug.md` · §7 → `wbs-verify` · §8 → `references/anti-patterns.md` · §9 → `wbs-rulebase`.
+§1 → `references/when-to-use.md` · §2 → `references/build-workflow.md` · §3 → `references/design-md.md` · §4 → `wbs-flaws` (F1–F12) · §5 → `wbs-gate` · §6 → `references/debug.md` · §7 → `wbs-verify` · §8 → `references/anti-patterns.md` · §9 → `wbs-rulebase`.

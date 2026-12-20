@@ -28,7 +28,7 @@ STATES = ("PLAN", "BUILD", "CHANGE", "STAGE", "AUDIT", "GATE", "SHIP", "MAINTAIN
 # What each state means, printed with `status` so the router can quote it.
 MEANING = {
     "PLAN": "Fill security/RULEBASE.md: data inventory and one worksheet per flow.",
-    "BUILD": "Build section by section; apply F1-F11 while writing.",
+    "BUILD": "Build section by section; apply F1-F12 while writing.",
     "CHANGE": "One change: review it, re-check behaviour, commit.",
     "STAGE": "Deployed to staging: recon, audit, probe, verify, fix.",
     "AUDIT": "Big release: a full external audit is running or merged.",

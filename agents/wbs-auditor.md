@@ -1,6 +1,6 @@
 ---
 name: wbs-auditor
-description: Static security review of one shard of a web app for the web-build-secure STAGE phase. Applies the F1-F11 flaw catalogue and the matching data-journey rules to the shard's files and writes shard-<id>.json. Started in parallel, one per shard, by the web-build-secure router.
+description: Static security review of one shard of a web app for the web-build-secure STAGE phase. Applies the F1-F12 flaw catalogue and the matching data-journey rules to the shard's files and writes shard-<id>.json. Started in parallel, one per shard, by the web-build-secure router.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 skills:

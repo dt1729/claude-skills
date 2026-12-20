@@ -42,3 +42,7 @@
 - [ ] 25. Logging and alerts on auth failures and 5xx spikes
 - [ ] 26. Dev, staging and prod use separate databases and keys
 - [ ] 27. Core flows tested on a phone (sign-up and checkout buttons reachable on a small screen)
+
+### AI features
+<!-- Added in version 2. -->
+- [ ] 28. Every LLM-calling route passes the direct and indirect injection tests, re-authorises each tool call as the user, escapes model output, and has a spend cap (F12); or N/A with evidence that no route calls an LLM

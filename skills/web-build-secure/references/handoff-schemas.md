@@ -39,7 +39,7 @@ Every handoff is a file under `.tmp/wbs/<run-id>/`. An agent receives the run di
 }
 ```
 
-`env_names` holds **names only, never values**. Keep shards to about 12 files each. Every F1–F11 must appear in at least one shard's `flaws`, or in `unknowns` with the reason.
+`env_names` holds **names only, never values**. Keep shards to about 12 files each. Every F1–F12 must appear in at least one shard's `flaws`, or in `unknowns` with the reason.
 
 ## shard-<id>.json (auditor → merge)
 

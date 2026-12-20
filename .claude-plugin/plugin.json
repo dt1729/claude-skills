@@ -1,7 +1,7 @@
 {
   "name": "web-build-secure",
   "version": "2.0.0",
-  "description": "Build and security-review AI-built web apps: a state machine from plan to launch, a flaw catalogue (F1-F11), a 99-rule data-journey rulebase, a 27-item evidence gate, check scripts, and recon/audit/probe/verify/fix subagents.",
+  "description": "Build and security-review AI-built web apps: a state machine from plan to launch, a flaw catalogue (F1-F12), a 99-rule data-journey rulebase, a 28-item evidence gate, check scripts, and recon/audit/probe/verify/fix subagents.",
   "author": { "name": "dt1729" },
   "repository": "https://github.com/dt1729/claude-skills",
   "keywords": ["security", "web", "vibe-coding", "supabase", "nextjs", "owasp", "launch-checklist"]

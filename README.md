@@ -1,6 +1,6 @@
 # web-build-secure
 
-A Claude Code plugin for building and launching AI-built (vibe-coded) web apps without the usual holes. It runs a state machine from first plan to after launch. It won't call an app "ready" until a 27-item gate has evidence for every item, and no confirmed high or critical finding is open.
+A Claude Code plugin for building and launching AI-built (vibe-coded) web apps without the usual holes. It runs a state machine from first plan to after launch. It won't call an app "ready" until a 28-item gate has evidence for every item, and no confirmed high or critical finding is open.
 
 ## Install
 
@@ -22,11 +22,11 @@ PLAN ─▶ BUILD ⇄ CHANGE ─▶ STAGE ─▶ (AUDIT) ─▶ GATE ─▶ SHIP
 | State | What happens | Main tools |
 |---|---|---|
 | PLAN | Data inventory and one worksheet per user flow | `wbs-rulebase`, `rulebase_check.py` |
-| BUILD | Section by section, applying F1–F11 while writing | `wbs-flaws`, `design-taste-frontend` if installed |
+| BUILD | Section by section, applying F1–F12 while writing | `wbs-flaws`, `design-taste-frontend` if installed |
 | CHANGE | One change: analyse, review, re-check behaviour, commit | `wbs-verify`, `/code-review`, `/security-review` |
 | STAGE | recon → parallel auditors → probes → an independent verifier → fixes | the 5 agents below, `merge_findings.py` |
 | AUDIT | Optional deep external audit for big releases | Cloudflare `security-audit` if installed |
-| GATE | 27 items, each with evidence or a waiver in your own words | `wbs-gate`, `gate.py` |
+| GATE | 28 items, each with evidence or a waiver in your own words | `wbs-gate`, `gate.py` |
 | SHIP | Allowed only when `gate.py` and `merge_findings.py blockers` both pass | `state.py` enforces it |
 
 **Agents**, which pass file paths to each other through `.tmp/wbs/<run>/`, not text:
@@ -45,7 +45,7 @@ PLAN ─▶ BUILD ⇄ CHANGE ─▶ STAGE ─▶ (AUDIT) ─▶ GATE ─▶ SHIP
 - `probe_live.py`: HTTPS, HSTS, CSP, clickjacking, cookies, CORS, source maps, `/.git`, `/.env` and admin routes. It sends GET and HEAD requests only.
 - `rate_probe.py`: expects HTTP 429; refuses to run without `--confirm`
 - `rls_check.sql`: Supabase RLS queries
-- `gate.py`: the 27-item gate
+- `gate.py`: the 28-item gate
 - `rulebase_check.py`: gaps in the filled rulebase
 - `merge_findings.py`: merges and verifies findings
 - `coverage.py`: proves the refactor lost no rule
@@ -64,9 +64,9 @@ PLAN ─▶ BUILD ⇄ CHANGE ─▶ STAGE ─▶ (AUDIT) ─▶ GATE ─▶ SHIP
 ```
 .claude-plugin/plugin.json, marketplace.json
 skills/web-build-secure/   router (SKILL.md) + references/ (build workflow, DESIGN.md, debug, anti-patterns, schemas)
-skills/wbs-flaws/          F1–F11 index + one reference per flaw
+skills/wbs-flaws/          F1–F12 index + one reference per flaw
 skills/wbs-rulebase/       99-rule data-journey template
-skills/wbs-gate/           gate rule + 27 items
+skills/wbs-gate/           gate rule + 28 items
 skills/wbs-verify/         verification rules and verdict words
 agents/                    5 subagents
 scripts/                   check scripts

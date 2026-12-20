@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The 27-item pre-launch gate, checked mechanically.
+"""The pre-launch gate (every item in gate-items.md), checked mechanically.
 
     gate.py init  [--root .]   write security/GATE.md from the item list
     gate.py check [--root .]   exit 0 only if every item is closed
@@ -17,7 +17,7 @@ description of command output. A passing build, "works", "done", "ok" or
 evidence. `--` is accepted for `—`.
 
 Output starts with one line the router quotes verbatim:
-    Ready: 27/27 closed (N waived)        exit 0
+    Ready: T/T closed (N waived)          exit 0
     Not ready: N open                     exit 1
 """
 from __future__ import annotations
@@ -29,7 +29,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ITEMS = HERE.parent / "skills" / "wbs-gate" / "references" / "gate-items.md"
-TOTAL = 27
+TOTAL = len(re.findall(r"^\s*- \[ \] \d+\. ", ITEMS.read_text(encoding="utf-8"), re.M))
 
 ITEM = re.compile(r"^\s*- \[( |x|X)\] (\d+)\. (.*)$")
 EVIDENCE = re.compile(r"(?:—|--)\s*evidence:\s*(\S.*)$")
